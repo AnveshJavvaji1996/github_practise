@@ -1,0 +1,20 @@
+name: First Test Pipeline
+description: This is a test pipeline for demonstration purposes.
+
+on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print message
+        run: echo "This is a test pipeline running on GitHub Actions."
+
+      - name: Show date and time
+        run: date
