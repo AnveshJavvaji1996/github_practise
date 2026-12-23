@@ -1,7 +1,6 @@
-name: First Test Pipeline
-description: This is a test pipeline for demonstration purposes.
+name: Pipeline-1
 
-on: 
+on:
   push:
     branches:
       - main
@@ -10,11 +9,21 @@ on:
       - main
 
 jobs:
-  say-hello:
+  test-job:
     runs-on: ubuntu-latest
     steps:
-      - name: Print message
-        run: echo "This is a test pipeline running on GitHub Actions."
-
-      - name: Show date and time
+      - name: First step
+        run: echo "Helo Anvesh Javvaji"
+      
+      - name: Print date and time
         run: date
+      
+      - name: Check Java version
+        run: java -version
+      
+      - name: Check Python version
+        run: python --version
+      
+      - name: Check Node.js version
+        run: node --version
+      
