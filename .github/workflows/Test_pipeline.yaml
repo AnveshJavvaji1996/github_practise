@@ -18,3 +18,12 @@ jobs:
 
       - name: Show date and time
         run: date
+
+      - name: Check Java version
+        run: java -version
+      
+      - name: Check Python version
+        run: python --version
+      
+      - name: Check Node.js version
+        run: node --version
