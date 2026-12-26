@@ -27,3 +27,12 @@ jobs:
       
       - name: Check Node.js version
         run: node --version
+      
+      - name: Display OS information
+        run: cat /etc/os-release
+      
+      - name: list files in the current directory
+        run: ls -la
+
+      - name: Completion message
+        run: echo "Workflow completed successfully!"
